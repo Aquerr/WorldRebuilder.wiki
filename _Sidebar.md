@@ -2,7 +2,7 @@
 
 :floppy_disk: [Installation](https://github.com/Aquerr/WorldRebuilder/wiki/Installation)
 
-:world_map: [Creating refillable containers](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions)
+:world_map: [Creating regions](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions)
 
 :file_folder: [Storage](https://github.com/Aquerr/WorldRebuilder/wiki/Storage)
 
