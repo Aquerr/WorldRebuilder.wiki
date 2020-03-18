@@ -1,0 +1,9 @@
+:house: [Home](https://github.com/Aquerr/WorldRebuilder/wiki)
+
+:floppy_disk: [Installation](https://github.com/Aquerr/WorldRebuilder/wiki/Installation)
+
+:world_map: [Creating refillable containers](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions)
+
+:file_folder: [Storage](https://github.com/Aquerr/WorldRebuilder/wiki/Storage)
+
+:closed_lock_with_key: [Permissions & Commands](https://github.com/Aquerr/WorldRebuilder/wiki/Permissions)
