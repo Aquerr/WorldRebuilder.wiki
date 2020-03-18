@@ -16,4 +16,4 @@ Recommended is to avoid giving these permissions to the normal players as this p
 | Info Command | `/wr region <region> info` | `worldrebuilder.command.region.info` | Gives access to info command |
 | Restore Time Command | `/wr region <region> restoretime <time>` | `worldrebuilder.command.region.restoretime` | Gives access to restore time command |
 | Active Command | `/wr region <region> active <isActive>` | `worldrebuilder.command.region.active` | Gives access to active command |
-| Drop Blocks Command | `/wr region <region> dropblocks <true|false>` | `worldrebuilder.command.region.dropblocks` | Gives access to drop block command |
+| Drop Blocks Command | `/wr region <region> dropblocks <true\|false>` | `worldrebuilder.command.region.dropblocks` | Gives access to drop block command |
