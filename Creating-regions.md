@@ -6,11 +6,11 @@ After getting the wand, you need to **mark** the desired region by using your **
 
 Simply select first corner of the region with left click and second corner of the region with right click.
 
-After that, use ``/wr createregion <name>`` command to create the region. **Note that you must specify the region's name.**
+After that, use ``/wr create_region <name>`` command to create the region. **Note that you must specify the region's name.**
 
 At this moment, your region is **complete** and will rebuild all destroyed blocks after **10 seconds**.
 
-To remove a region simply run ``/wr deleteregion <name>``.
+To remove a region simply run ``/wr delete_region <name>``.
 
 ## Marking regions as active or not active
 
@@ -26,12 +26,12 @@ It is useful if you want to edit blocks inside a region you don't want to delete
 
 It is possible to change the time after which the region will be rebuilt.
 
-Simply run ``/wr region <name> restoretime <time>`` to change region's rebuild time.
+Simply run ``/wr region <name> restore_time <time>`` to change region's rebuild time.
 ``<name>`` is the name of the region you want to update and ``<time>`` is the new rebuild time.
 
 ## Change block drop in region
 
 **By default** blocks inside region are being dropped on the ground after being destroyed. 
 
-You can change this behaviour by using following command ``/wr region <name> dropblocks <true|false>``
+You can change this behaviour by using following command ``/wr region <name> drop_blocks <true|false>``
 
