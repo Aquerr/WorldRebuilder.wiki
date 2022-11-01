@@ -10,10 +10,11 @@ Recommended is to avoid giving these permissions to the normal players as this p
 | Help Command | `/wr help` | `worldrebuilder.command.help` | Gives access help command |
 | Wand Command | `/wr wand` | `worldrebuilder.command.wand` | Gives access to wand command |
 | List Command | `/wr list` | `worldrebuilder.command.list` | Shows the list of all regions |
-| Create Command | `/wr createregion <name>` | `worldrebuilder.command.createregion` | Gives access to create command |
-| Delete Command | `/wr deleteregion <name>` | `worldrebuilder.command.deleteregion` | Gives access to delete command |
+| Create Command | `/wr create_region <name>` | `worldrebuilder.command.createregion` | Gives access to create command |
+| Delete Command | `/wr delete_region <name>` | `worldrebuilder.command.deleteregion` | Gives access to delete command |
 | Region Command | `/wr region` | `worldrebuilder.command.region` | Gives access to all region commands |
 | Info Command | `/wr region <region> info` | `worldrebuilder.command.region.info` | Gives access to info command |
-| Restore Time Command | `/wr region <region> restoretime <time>` | `worldrebuilder.command.region.restoretime` | Gives access to restore time command |
-| Active Command | `/wr region <region> active <true|false>` | `worldrebuilder.command.region.active` | Gives access to active command |
-| Drop Blocks Command | `/wr region <region> dropblocks <true\|false>` | `worldrebuilder.command.region.dropblocks` | Gives access to drop block command |
+| Restore Time Command | `/wr region <region> restore_time <time>` | `worldrebuilder.command.region.restoretime` | Gives access to restore time command |
+| Active Command | `/wr region <region> active <true\|false>` | `worldrebuilder.command.region.active` | Gives access to active command |
+| Drop Blocks Command | `/wr region <region> drop_blocks <true\|false>` | `worldrebuilder.command.region.dropblocks` | Gives access to drop block command |
+| Force Rebuild Command | `wr region <region> force_rebuild` | `worldrebuilder.command.region.forcerebuild` | Force rebuilds region
