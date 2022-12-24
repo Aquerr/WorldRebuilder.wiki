@@ -17,9 +17,9 @@ Recommended is to avoid giving these permissions to the normal players as this p
 | Restore Time Command | `/wr region <region> restore_time <time>` | `worldrebuilder.command.region.restore_time` | Change region rebuild time |
 | Active Command | `/wr region <region> active <true\|false>` | `worldrebuilder.command.region.active` | Activate/Deactivate region |
 | Drop Blocks Command | `/wr region <region> drop_blocks <true\|false>` | `worldrebuilder.command.region.drop_blocks` | Change if block could drop loot |
-| Force Rebuild Command | `wr region <region> force_rebuild` | `worldrebuilder.command.region.force_rebuild` | Force rebuilds region
-| Strategy Command | `wr region <region> strategy <new_strategy> [<predefined_blocks>]` | `worldrebuilder.command.region.strategy` | Change region rebuild strategy
-| Strategy Command | `wr region <region> list_notifications` | `worldrebuilder.command.region.list_notifications` | List notifications for given region
-| Strategy Command | `wr region <region> add_notification <timeBeforeRebuild> <message>` | `worldrebuilder.command.region.add_notification` | Add notification for given region
-| Strategy Command | `wr region <region> delete_notification <timeBeforeRebuild>` | `worldrebuilder.command.region.delete_notification` | Delete notification for given time before rebuild
-| Tasks Command | `wr tasks` | `worldrebuilder.command.scheduler_tasks` | For debug purposes. Shows list of active WR scheduler tasks
+| Force Rebuild Command | `/wr region <region> force_rebuild` | `worldrebuilder.command.region.force_rebuild` | Force rebuilds region
+| Strategy Command | `/wr region <region> strategy <new_strategy> [<predefined_blocks>]` | `worldrebuilder.command.region.strategy` | Change region rebuild strategy
+| Strategy Command | `/wr region <region> list_notifications` | `worldrebuilder.command.region.list_notifications` | List notifications for given region
+| Strategy Command | `/wr region <region> add_notification <timeBeforeRebuild> <message>` | `worldrebuilder.command.region.add_notification` | Add notification for given region
+| Strategy Command | `/wr region <region> delete_notification <timeBeforeRebuild>` | `worldrebuilder.command.region.delete_notification` | Delete notification for given time before rebuild
+| Tasks Command | `/wr tasks` | `worldrebuilder.command.scheduler_tasks` | For debug purposes. Shows list of active WR scheduler tasks
