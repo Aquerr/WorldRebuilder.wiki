@@ -7,3 +7,8 @@
 :file_folder: [Storage](https://github.com/Aquerr/WorldRebuilder/wiki/Storage)
 
 :closed_lock_with_key: [Permissions & Commands](https://github.com/Aquerr/WorldRebuilder/wiki/Permissions)
+
+
+***
+
+:world_map: [Creating regions (old API-7)](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions-api-7)
