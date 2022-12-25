@@ -8,5 +8,6 @@ Check out the **menu below** or **menu on the right side** to get to know how ev
 
 * [Installation](https://github.com/Aquerr/WorldRebuilder/wiki/Installation)
 * [Creating regions](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions)
+* [Rebuild strategies](https://github.com/Aquerr/WorldRebuilder/wiki/Rebuild-Strategies)
 * [Storage](https://github.com/Aquerr/WorldRebuilder/wiki/Storage)
 * [Permissions & Commands](https://github.com/Aquerr/WorldRebuilder/wiki/Permissions)
