@@ -4,6 +4,8 @@
 
 :world_map: [Creating regions](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions)
 
+🔨 [Rebuild strategies](https://github.com/Aquerr/WorldRebuilder/wiki/Rebuild-Strategies)
+
 :file_folder: [Storage](https://github.com/Aquerr/WorldRebuilder/wiki/Storage)
 
 :closed_lock_with_key: [Permissions & Commands](https://github.com/Aquerr/WorldRebuilder/wiki/Permissions)
