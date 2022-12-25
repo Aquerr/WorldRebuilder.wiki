@@ -13,7 +13,7 @@
 
 ***
 
-Old section for API-7
+### Old section for API-7
 
 :world_map: [Creating regions (old API-7)](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions-API-7)
 
