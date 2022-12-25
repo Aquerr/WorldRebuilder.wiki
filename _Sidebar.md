@@ -13,6 +13,8 @@
 
 ***
 
+Old section for API-7
+
 :world_map: [Creating regions (old API-7)](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions-API-7)
 
 :closed_lock_with_key: [Permissions & Commands (old API-7)](https://github.com/Aquerr/WorldRebuilder/wiki/Permissions-API-7)
