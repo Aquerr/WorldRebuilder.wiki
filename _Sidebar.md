@@ -1,4 +1,4 @@
-API-8 onwards
+API-8 and newer
 
 :house: [Home](https://github.com/Aquerr/WorldRebuilder/wiki)
 
