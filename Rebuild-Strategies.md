@@ -1,3 +1,7 @@
+**Note: Rebuild Strategies are available since version 2.0.0 (Sponge 8 - MC 1.16.5) to see wiki for Sponge 7 (1.12.2) [click here.](https://github.com/Aquerr/WorldRebuilder/wiki/Creating-regions-API-7)**
+
+____
+
 In **WorldRebuilder**, a region can be setup with different **rebuild strategy** to fulfill your needs.
 
 A **rebuild strategy** is basically a way of how blocks are rebuild in a region.
